@@ -195,6 +195,33 @@ while (keys.hasNext()) {
 // (2) keySet() 사용
 for (String key : map.keySet()) { ... }
 ```
+<br>
+
+## Set
+### 선언 방법
+```
+Set<String> set = new HashSet<>();
+```
+
+### 함수
+- `add()`: 데이터 추가
+- `remove()`: 데이터 삭제
+
+### 반복
+```
+Set<String> set = new HashSet<>();
+set.add("A");
+set.add("B");
+set.add("C");
+
+// (1) Iterator 사용
+Iterator<String> it = set.iterator();
+while (it.hasNext()) {
+    String s = it.next();
+    ...
+}
+```
+
 
 <br>
 
